@@ -31,6 +31,8 @@ https://shinminsu11.github.io/human-first-words/태극.html
 
 ​​&ensp;​&ensp;​&ensp;   https://shinminsu11.github.io/human-first-words/태극(댄스).html
 
+​​&ensp;​&ensp;​&ensp;   https://shinminsu11.github.io/human-first-words/태극(합창).html
+
 ▶️복희 여와
 https://shinminsu11.github.io/human-first-words/song.html
 
